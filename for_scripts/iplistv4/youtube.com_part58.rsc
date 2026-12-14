@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=youtube.com address=64.233.170.134} on-error {}
 :do {add list=$AddressList comment=youtube.com address=64.233.170.136} on-error {}
 :do {add list=$AddressList comment=youtube.com address=64.233.170.138} on-error {}
 :do {add list=$AddressList comment=youtube.com address=64.233.170.139} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=youtube.com address=64.233.191.118} on-error {}
 :do {add list=$AddressList comment=youtube.com address=64.233.191.119} on-error {}
 :do {add list=$AddressList comment=youtube.com address=64.233.191.129} on-error {}
-:do {add list=$AddressList comment=youtube.com address=64.233.191.132} on-error {}
